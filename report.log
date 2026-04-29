@@ -1,0 +1,5 @@
+2026-03-18 17:02:17,953 - pyswarms.single.global_best - INFO - Optimize for 1000 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.8}
+2026-03-18 17:02:18,913 - pyswarms.single.global_best - INFO - Optimization finished | best cost: 999707.1901445241, best pos: [1.80321076e-01 1.36314718e-02 8.66882773e-01 8.26941439e-01
+ 4.14102801e-01 5.29405769e-01 1.95648075e-02 6.85029842e-01
+ 3.50591765e-01 9.35859712e+01 9.89134679e+01 9.96747484e+01
+ 7.35759845e-01]
